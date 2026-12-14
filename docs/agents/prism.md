@@ -37,9 +37,9 @@ Always check the visible workflow and audience before sharing sensitive material
 
 ## Member Agent Assistance
 
-Members can request personalized organizational AI assistance through the Infrastructure Maestro using the Guild’s current infrastructure. A member profile can surface relevant Guild updates, summarize the member’s activity, and suggest potential collaborators or projects based on approved sources and the member’s interests.
+Members can request personalized organizational AI assistance through the Infrastructure Steward using the Guild’s current infrastructure. A member profile can surface relevant Guild updates, summarize the member’s activity, and suggest potential collaborators or projects based on approved sources and the member’s interests.
 
-Delivery can be tailored to supported channels, including email or Discord messages. Tell the Infrastructure Maestro what you want to follow and how you prefer to receive it. Setup and delivery are being automated further, but the benefit is available now. See [Member Benefits](/docs/membership/member-benefits) for the broader Guild Kit.
+Delivery can be tailored to supported channels, including email or Discord messages. Tell the Infrastructure Steward what you want to follow and how you prefer to receive it. Setup and delivery are being automated further, but the benefit is available now. See [Member Benefits](/docs/membership/member-benefits) for the broader Guild Kit.
 
 ## Steward Agent Assistants
 
@@ -51,6 +51,6 @@ The profile should inherit the permissions and boundaries of the steward workflo
 
 Prism supports judgment; it does not replace it. Members remain responsible for checking sensitive claims, governance proposals, client commitments, financial instructions, permissions, and anything that acts outside a reversible draft workflow.
 
-Governance roles and sensitive infrastructure access must retain a named human owner. An agent may assist that person, but it should not become the ultimate holder of privileged authority. See the proposed accountability model in [DAO Roles and Hats Governance](/docs/dao-operations/dao-roles).
+Governance roles and sensitive infrastructure access must retain a named human owner. An agent may assist that person, but it should not become the ultimate holder of privileged authority. See the steward accountability cycle in [DAO Roles and Hats Governance](/docs/dao-operations/dao-roles).
 
 Do not treat an agent response as ratified Guild policy. The handbook, final RIPs, onchain proposals, contracts, and decisions recorded by the responsible people remain the durable authorities for their respective domains.

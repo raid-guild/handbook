@@ -8,53 +8,56 @@ sidebar_label: DAO Roles (Hats)
 
 RaidGuild uses [Hats Protocol](https://app.hatsprotocol.xyz) to delegate operational responsibilities and limited authority without requiring every decision to happen at the full shareholder level. Governance roles should make it clear who is responsible, what authority they hold, how they are accountable, how they are compensated, and how control passes to a successor.
 
-## Direction for a Simpler Hats Tree
+## Current Hats Tree
 
-The existing Hats tree has become more complex than current operations justify. The working direction is to simplify it before Q4 and make every retained role explicit enough that members can understand its purpose, powers, obligations, funding, and transition path.
+RaidGuild moved to a new, simplified tree in Q4 2026 through [RIP #236](https://github.com/raid-guild/RIPs/issues/236). The [current tree](https://app.hatsprotocol.xyz/trees/100/1822) is number 1822 on Gnosis and replaces [tree 92](https://app.hatsprotocol.xyz/trees/100/92).
 
-### Areas of Alignment
+The new tree is flat. The DAO wears the [top hat](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822), and every other hat sits directly beneath it.
 
-- Separate elected steward positions from self-appointed archetype and member hats.
+| Hat | Responsible for | Budget per quarter |
+| --- | --- | ---: |
+| [Brand Steward](#brand-steward---unifying-our-shared-aesthetic-and-persona) | Brand direction and the design system | ~$400 |
+| [Knowledge Steward](#knowledge-steward---keeping-our-knowledge-maintained) | The handbook and durable Guild knowledge | ~$400 |
+| [Infrastructure Steward](#infrastructure-steward---holder-of-the-devops-keys) | Infrastructure, deployments, and SaaS accounts | ~$1,084 |
+| [Participation Steward](#participation-steward---tracker-of-member-activeness) | Member participation records and share rewards | ~$400 |
+| [Sync Steward](#sync-steward---coordinating-the-synchronous-layer) | Meeting agendas and cadence | ~$1,200 |
+| [Accounting Steward](#accounting-steward---keeper-of-the-treasury) | Treasury reporting and steward streams | ~$500 |
+| [Hat Tree Steward](#hat-tree-steward---coordinating-steward-accountability) | Steward reports and quarterly tree reviews | ~$400 |
+| [Bard Steward](#bard-steward---voice-of-the-guild) | Social media voice, content, and metrics | ~$400 |
+| [Mini-admin](#mini-admin---discord-administrators) | Discord roles and channels | Unpaid |
+
+Budgets are the live Superfluid streams from the DAO as of December 2026. Members can see current wearers and streams in the members-only [Accounting app](https://accounting.raidguild.org/hat-stewards).
+
+### Steward Hat Rules
+
+- **Two-hat limit:** no individual may wear more than **2 steward hats** at the same time. The tree does not enforce this onchain, so check a nominee's current hats before proposing them.
+- **Assigned by the DAO:** steward hats cannot be self-claimed. Because the DAO wears the top hat, assigning, transferring, or changing a hat takes a [DAO proposal](/docs/dao-operations/#making-a-proposal). A wearer can renounce their own hat at any time.
+- **One Safe per steward hat:** each steward hat grants signing authority over its own Safe on Gnosis, which receives that role's budget stream.
+
+## Steward Accountability
+
+The [Hat Tree Steward](#hat-tree-steward---coordinating-steward-accountability) coordinates a recurring review of every steward role:
+
+1. **Monthly reports** — every steward submits a report to the Hat Tree Steward, who makes sure Raida ingests it.
+2. **Public summary** — the Hat Tree Steward publishes a monthly summary and flags any steward who did not submit a required report.
+3. **Quarterly review** — at the end of each quarter, the Hat Tree Steward identifies hats to add, remove, or update, and wearers who may need to rotate because of persistent inactivity or unmet responsibilities.
+4. **RIP and approval** — the Hat Tree Steward prepares a [RIP](/docs/dao-operations/rips) for the resulting changes, and members decide through the normal governance process.
+
+The Hat Tree Steward is a coordinator, not a gatekeeper. Any member can propose a change to the tree independently.
+
+### Working Principles
+
 - Keep a named human accountable for governance roles and sensitive infrastructure access. Agents may assist with research, reporting, reminders, and other workflows, but should not be the ultimate owner of privileged authority.
-- Introduce a **Hat Tree Steward** who requests quarterly steward reports, synthesizes findings, and proposes changes to the tree.
-- Preserve every member’s ability to propose a change independently; the Hat Tree Steward is a coordinator, not a gatekeeper.
 - Treat compensation as a forcing function. If RaidGuild will not fund a role, examine whether the role needs to exist.
 - Prefer recurring accountability and succession planning over rigid term limits.
 
-### Proposed Quarterly Accountability Loop
-
-1. **Steward report** — each steward reports on responsibilities, authority used, activity, budget, dependencies, risks, and transition readiness.
-2. **Hat Tree Steward synthesis** — the Hat Tree Steward compares the reports with the current tree and identifies gaps, overlap, inactivity, and structural changes to consider.
-3. **Public review** — members inspect the synthesis, challenge assumptions, and propose alternatives.
-4. **Proposed changes** — concrete changes to hats, charters, budgets, or appointments are prepared.
-5. **Governance approval** — members approve, reject, or amend the proposal through the appropriate governance process.
-6. **Updated tree and handoff documentation** — approved changes are executed and the handbook, permissions, budgets, and transition records are updated.
-
-### Recommended Handoff
-
-**Proposed owner:** ECWireless, supported by current stewards and open member feedback.
-
-**Proposed timing:** Gather feedback for approximately two weeks, then prepare a governance proposal before Q4.
-
-The proposed work should produce:
-
-| Deliverable | Minimum contents |
-| --- | --- |
-| **Current-tree audit** | Every hat’s holder, purpose, authority, budget, activity, and dependencies |
-| **Simplified-tree proposal** | Hats to retain, merge, create, or remove, with the rationale for each change |
-| **Standard steward charter** | Responsibilities, authorities, reporting cadence, compensation, challenge or removal process, and transition requirements |
-| **Hat Tree Steward specification** | Appointment, authority, reporting responsibilities, oversight, challenge, replacement, and boundaries |
-| **Infrastructure Steward specification** | Account administration, payment infrastructure, credential and key custody, human accountability, and agent boundaries |
-| **Infrastructure succession plan** | Restore the RaidGuild card in Q4, document operational handoffs, and prepare a successor for 2027 |
-
 :::warning Review note · Open governance decisions
 
-The following points remain unresolved:
+RIP #236 did not settle the following points:
 
-- which hats should be retained, merged, added, or removed;
 - whether hats should have minimum tenure, formal challenge procedures, or both;
-- what quarterly reports must contain and what happens when a steward is inactive;
-- who appoints, reviews, challenges, and replaces the Hat Tree Steward;
+- what monthly reports must contain, and what happens after a missed report is flagged;
+- how the Hat Tree Steward is reviewed, challenged, and replaced;
 - how budgets should map to responsibilities; and
 - the exact boundary between agent automation and human-controlled authority.
 
@@ -64,15 +67,172 @@ Do not present these choices as policy until member review and governance approv
 
 > **Design principle:** Every privileged function should have a named human accountable for it, a visible review cycle, and a documented transition path.
 
-## Existing Role Inventory
+## Steward Roles
 
-The roles, budgets, permissions, and appointment paths below describe the existing tree and historical operating model. Use the live [RaidGuild Hats Tree](https://app.hatsprotocol.xyz/trees/100/92) for the current structure and the members-only [Accounting app](https://accounting.raidguild.org/hat-stewards) for current Hat wearers.
+The responsibilities and authorities below summarize what is recorded on each hat. If they differ, the hat itself is the current source.
 
-_loosely ordered by permanence/value shown so far_
+### Brand Steward - Unifying our shared aesthetic and persona
 
-:::tip
+The [_Brand Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.1) provides direction for the Guild's brand and design across its digital domains.
 
-Create a new Role via a proposal, read more about [Proposing a Role](#proposing-a-role).
+**Responsibilities**
+
+- Provide brand direction, incorporating feedback from Archers and the wider Guild
+- Develop a playbook that helps Archers apply their own style on top of the RaidGuild brand
+- Maintain consistent language across brand copy
+
+**Authorities**
+
+- Direct the Guild's brand and ecosystem presence, including [raidguild.org](https://raidguild.org)
+- Manage the Guild's design system and related Figma files
+- Iterate on the [design system](https://www.brand.raidguild.org/) and coordinate its implementation in developer tooling
+
+The Brand Steward does not have authority over the language of social media posts. That belongs to the [Bard Steward](#bard-steward---voice-of-the-guild).
+
+See the [RaidGuild design system](/docs/dao-operations/design-system) page and the <span class="channels">[#brand](https://discord.com/channels/684227450204323876/1176281724838232185)</span> and <span class="channels">[#dot-org](https://discord.com/channels/684227450204323876/1176281724838232185)</span> Discord channels.
+
+_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks. Roughly, up to a third of the budget should be used for Steward coordination responsibilities and planning._
+
+### Knowledge Steward - Keeping our knowledge maintained
+
+The [_Knowledge Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.2), formerly the Handbook Steward, maintains [this handbook](/) and the Guild's other durable knowledge.
+
+**Responsibilities**
+
+- Inspect the handbook regularly for out-of-date content
+- Consult experienced members to document complex workflows and processes
+- Expand the scope of documented knowledge where needed
+
+The main resources are the [handbook repo](https://github.com/raid-guild/handbook) and the <span class="channels">[#handbook](https://discord.com/channels/684227450204323876/1176281724838232185)</span> Discord channel.
+
+_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks. Roughly, up to a third of the budget should be used for Steward coordination responsibilities and planning._
+
+### Infrastructure Steward - Holder of the devops keys
+
+The [_Infrastructure Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.3), formerly the Infrastructure Maestro, keeps RaidGuild's infrastructure, deployment pipelines, and SaaS services secure and reliable. If you need to deploy new infrastructure, reach out to them.
+
+**Responsibilities**
+
+- Keep RaidGuild infrastructure accounts secure
+- Keep deployment pipelines operational when members push updates
+- Maintain the infrastructure and SaaS services required to keep the Guild running
+- Manage payments for those services
+- Maintain enough account access and documentation for the role to be handed to another wearer
+
+**Authorities**
+
+- Administrative access to RaidGuild infrastructure and SaaS accounts
+- Manage the access and permissions needed to keep those services secure and operational
+- Signing authority over the [Infrastructure Steward Safe](https://app.safe.global/home?safe=gno:0xa487612252fe2a816d4Bbd00a42DC9DEbAC3c36F), which pays for infrastructure and is funded by an [active stream](https://app.superfluid.org/stream/gnosis/0x181ebdb03cb4b54f4020622f1b0eacd67a8c63ac-0xa487612252fe2a816d4bbd00a42dc9debac3c36f-0x59988e47a3503aafaa0368b9def095c818fdca01-0.0) from the DAO
+
+**Q4 2026 goal:** clean up infrastructure tooling, account access, and payment systems so the hat can be handed to another wearer after the end of the quarter.
+
+Current services:
+
+- [Vercel](https://vercel.com)
+- [Netlify](https://www.netlify.com/)
+- [Pinata](https://pinata.cloud)
+- [The Graph](https://thegraph.com)
+- [Railway](https://railway.app)
+- [Heroku](https://heroku.com)
+- [Google Cloud](https://cloud.google.com/)
+- [Google Workspace](https://workspace.google.com/)
+- [Guild.xyz](https://guild.xyz/raidguild)
+- [DigitalOcean](https://www.digitalocean.com/)
+- [x.com](https://www.x.com/)
+
+### Participation Steward - Tracker of Member Activeness
+
+The [_Participation Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.4) keeps an organized, public table of all active participants. It includes what they participated in, their member address, and how many shares they will be rewarded with.
+
+See the [original role proposal](https://github.com/raid-guild/RIPs/issues/213) and its [latest amendment](https://github.com/raid-guild/RIPs/issues/227).
+
+_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks._
+
+### Sync Steward - Coordinating the synchronous layer
+
+The [_Sync Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.5) coordinates the Guild's [synchronous meetings](../discord/meetings) so they are efficient and useful to members and attendees.
+
+**Responsibilities**
+
+- Keep an ear to the ground on topics occurring in the Guild
+- Shape each agenda from the topics that surface, and move topics that need more time to a later or separate discussion
+- Resurface discussions that petered out, and keep regular tabs on RIPs and upcoming Raids
+- Encourage the Guild to revisit its roadmap
+
+**Authorities**
+
+- Drive the agenda for regular gatherings
+- Hunt for Moloch sightings in projects, Raids, and adventures
+
+The Sync Steward can ask other members to host or take notes. The Jester and Scribe hats were not carried over to the current tree.
+
+_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks. Roughly, up to a third of the budget should be used for Steward coordination responsibilities and planning._
+
+### Accounting Steward - Keeper of the Treasury
+
+The [_Accounting Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.6), formerly the Angry Dwarf, looks after the treasury and the Guild's accounting procedures.
+
+**Responsibilities**
+
+- Produce quarterly accounting reports
+- Ensure Cleric SOPs are followed
+- Recommend sensible portfolio management through proposals, which the Guild is not required to accept
+- Keep steward Superfluid streams running at all times so quarterly steward budgets remain funded
+
+**Authorities**
+
+- Write access to accounting reports and the official portfolio management document
+- Manage the accounting SOP documents
+
+_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks._
+
+### Hat Tree Steward - Coordinating steward accountability
+
+The [_Hat Tree Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.7) runs the [accountability cycle](#steward-accountability) and keeps the Hats tree accurate and organized.
+
+**Responsibilities**
+
+- Collect monthly reports from all stewards and ensure Raida ingests them
+- Publish a public monthly summary of steward reports
+- Flag and report when a steward fails to submit a required report
+- Review the tree at the end of each quarter and prepare RIPs for the resulting changes
+- Keep the tree accurate as RaidGuild's stewardship structure changes
+- Propose and manage an independent RIP for a RaidGuild Hats frontend by the end of Q4 2026
+
+**Authorities**
+
+- Propose changes to the tree through the normal RIP process
+- No direct authority over other stewards or their hats
+
+### Bard Steward - Voice of the Guild
+
+The [_Bard Steward_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.8) maintains RaidGuild's social media voice and strategy.
+
+**Responsibilities**
+
+- Maintain consistent language and voice across RaidGuild social posts
+- Guide contributors on creating appropriate RaidGuild content
+- Track and report social media metrics
+- Communicate RaidGuild's overall social media strategy
+- Maintain visibility into the social content pipeline
+
+**Authorities**
+
+- Access RaidGuild's social media accounts
+- Publish from those accounts independently
+
+This hat is separate from the Bard [class role](/docs/membership/skills-roles), which describes a member's skills.
+
+## Other Roles
+
+### Mini-admin - Discord administrators
+
+[_Mini-admins_](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822.9) are high-level administrators for the RaidGuild Discord. They help visitors and members who have trouble getting the right roles, and they manage channels and categories. The hat grants the Mini-admin Discord role through [Guild.xyz](https://guild.xyz/raidguild). Up to 10 people can wear it at once.
+
+:::info Ganggang is on the previous tree
+
+Ganggang was not carried over to the current tree, and its place in the new structure has not been decided. The section below describes the role as it was set up on tree 92.
 
 :::
 
@@ -104,179 +264,17 @@ The _Ganggang_ role requires holding two other roles in order to claim:
 
 Currently the _Ganggang_ multisig (Safe) authority exists as a 3/7, so up to 7 Guild Members can hold the _Ganggang_ role at one time and it will require 3 to confirm a transaction. If a member needs to be rotated we can raise a proposal to transfer the role from an existing holder(s) to the new appointee(s). A member of _Ganggang_ can also renounce their role (and signing authority) at any time, if needed.
 
-### Infrastructure Maestro - Holders of the devops keys
+## Proposing a Role
 
-The [_Infrastructure Maestro(s)_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.5.1.5) are responsible for making sure the infrastructure accounts are secured and pipelines are deploying when other members push updates. Since these SaaS services tend to charge per seat, we've elected to consolidate these permissions to a couple of representatives acting as backups for each other.
+Start with the [RIP process](/docs/dao-operations/rips) so members can discuss the role's responsibilities, authorities, budget, and wearer. Check the [steward hat rules](#steward-hat-rules) before recommending someone.
 
-The _Infrastructure Maestro (IM)_ role also has its own multisig (Safe) for receiving ongoing resources for these SaaS services that keep the Guild running. There is an [active stream](https://app.superfluid.org/stream/gnosis/0x181ebdb03cb4b54f4020622f1b0eacd67a8c63ac-0xcbf079a94e2ca54cde49478e92561215c9f534bf-0x59988e47a3503aafaa0368b9def095c818fdca01-0.0?view=0x181eBDB03cb4b54F4020622F1B0EAcd67A8C63aC) running from the [Guild](https://app.superfluid.org/?view=0x181eBDB03cb4b54F4020622F1B0EAcd67A8C63aC) to the [IM Safe](https://app.superfluid.org/?view=0xcBF079a94e2cA54CDe49478e92561215c9F534bF) and this stream can be deactivated at any time with a proposal from the Guild. The Safe is configured as a 1/1 with either of the current wearers able to claim the signing authority.
-
-Current services handled by _Infrastructure Maestro_:
-
-- [Vercel](https://vercel.com)
-- [Pinata](https://pinata.cloud)
-- [TheGraph](https://thegraph.com)
-- [Railway](https://railway.app)
-- [Heroku](https://heroku.com)
-- [Google Cloud](https://cloud.google.com/)
-- [Guild.xyz](https://guild.xyz/raidguild)
-- [DigitalOcean](https://www.digitalocean.com/)
-
-If you need to deploy new infra, reach out to one of the IMs to get it updated.
-
-:::info[Latest budget]
-
-~2.5k per year
-
-:::
-
-#### Claiming the _Infrastructure Maestro_ role
-
-The _Infrastructure Maestro_ role requires holding two other roles in order to claim:
-
-1. [_RaidGuild Member_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.1)
-2. [_Healer (Operations)_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.5.1.2)
-3. Claim the [_Infrastructure Maestro_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.5.1.5) role and associated Safe signing authority
-
-### Brand Steward - Unifying our shared aesthetic and persona
-
-The [_Brand Steward_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.4.1.4) is responsible for providing a cohesive brand across the feel & aesthetic of the Guild's digital domains. Several resources are offered to provide guidance to Guild members applying the brand to their project or implementation.
-
-- [Raid Guild design system](/docs/dao-operations/design-system) (to be converted to Tailwind theme/Shadcn components)
-- <span class="channels">[#brand](https://discord.com/channels/684227450204323876/1176281724838232185)</span> and <span class="channels">[#dot-org](https://discord.com/channels/684227450204323876/1176281724838232185)</span> Discord channels
-
-The _Brand Steward_ requests a regular budget where needed to ensure the project and maintenance are advanced. The Steward will document goals for the current budget and provide regular updates throughout the duration of the epoch.
-
-:::info[Latest budget]
-
-~1.6k per year
-
-:::
-
-_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks. Roughly, up to a third of the budget should be used for Steward coordination responsibilities and planning._
-
-#### Claiming the _Brand Steward_ role
-
-To claim the _Brand Steward_ role a member will need to claim two other roles:
-
-1. [_RaidGuild Member_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.1)
-2. [_Archer (Design)_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.4.1.2)
-3. The _Brand Steward_ role is appointed by the [_Ganggang_](#ganggang---quality-assurance-delegates) role via offchain consensus
-   - Claim the _Brand Steward_ role
-
-### Handbook Steward - Keeping our knowledge maintained
-
-The [_Handbook Steward_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.4.2.4) is responsible for budgeting and directing maintenance of [this Handbook](/). The main resources for the Steward are the [Handbook repo](https://github.com/raid-guild/handbook) and the <span class="channels">[#handbook](https://discord.com/channels/684227450204323876/1176281724838232185)</span> Discord channel.
-
-The _Handbook Steward_ requests a regular budget where needed to ensure the project and maintenance are advanced. The Steward will document goals for the current budget and provide regular updates throughout the duration of the epoch.
-
-:::info[Latest budget]
-
-~1.6k per year
-
-:::
-
-_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks. Roughly, up to a third of the budget should be used for Steward coordination responsibilities and planning._
-
-#### Claiming the _Handbook Steward_ role
-
-To claim the _Handbook Steward_ role a member will need to claim two other roles:
-
-1. [_RaidGuild Member_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.1)
-2. [_Scribe (Content)_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.4.2.2)
-3. The _Handbook Steward_ role is appointed by [_Ganggang_](#ganggang---quality-assurance-delegates) via offchain consensus
-4. Claim the _Handbook Steward_ role
-
-### Sync Steward - Coordinating the synchronous layer
-
-The [_Sync Steward_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.5.3) is responsible for coordinating the Guild's [synchronous meetings](../discord/meetings) so they are efficient and useful to members and attendees. The Sync Steward can optionally delegate hosting and scribing responsibilities to a Jester and/or Scribe.
-
-#### Sync Steward Auxiliary Roles
-
-- **_Jester_** - _Sync Jesters_ are responsible for emceeing the synchronous gatherings. They can leverage known topics and field topics that are relevant to current goals of the Guild.
-- **_Scribe_** - _Sync Scribes_ are responsible for recording meeting notes and sharing insights with the wider Guild
-
-The Sync Steward is responsible for coordinating with the wider Guild to make sure topics to be discussed are relevant. They also encourage members to pick up the other roles for meetings in which they'll be in attendance.
-
-The Steward requests a regular budget where needed to ensure the members are incentivized to participate. The Steward will document goals for the current budget and provide regular updates throughout the duration of the epoch.
-
-:::info[Latest budget]
-
-~2k per quarter
-
-:::
-
-_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks. Roughly, up to a third of the budget should be used for Steward coordination responsibilities and planning._
-
-#### Claiming a Sync Steward, Jester, or Scribe role
-
-To claim a _Sync Steward_, _Jester_, or _Scribe_ role, a member will first need to claim these two prerequisite roles:
-
-1. [_RaidGuild Member_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.1)
-2. [_Tavern Keeper (Community)_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.5.2)
-3. The _Sync Steward_ role is appointed by the [_Ganggang_](#ganggang---quality-assurance-delegates) role via offchain consensus
-   - Claim the _Sync Steward_ role
-4. The _Jester_ and _Scribe_ roles are appointed by the _Sync Steward_ role via offchain consensus
-   - Claim the _Jester_ or _Scribe_ role
-
-### Participation Steward - Tracker of Member Activeness
-
-The [_Participation Steward_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.5.1.6) is responsible for keeping an organized and public table of all active participants; this includes what they participated in, what their member address is, and how many shares they will be rewarded with.
-
-See the original role creation proposal [here](https://github.com/raid-guild/RIPs/issues/213), and the latest amendment [here](https://github.com/raid-guild/RIPs/issues/227).
-
-:::info[Latest budget]
-
-~3k per year
-
-:::
-
-_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks._
-
-### Angry Dwarf - Keeper of the Treasury
-
-The [_Angry Dwarf_](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.5.6) is responsible for creating quarterly accounting reports, ensuring cleric SOPs are followed, and implementing sensible portfolio management.
-
-:::info[Latest budget]
-
-~2k per year
-
-:::
-
-_It's expected that a majority of the budget is allocated to completing the actual execution/implementation tasks._
-
-## Roles Chart (Hats Tree)
-
-[`app.hatsprotocol.xyz/trees/100/92`](https://app.hatsprotocol.xyz/trees/100/92)
-
-![RaidGuild Hats Tree](/img/rg-tree.png)
-
-### Overview
-
-#### Top (Root) Hat
-
-The [top (root) hat](https://app.hatsprotocol.xyz/trees/100/92?hatId=92) is the parent of all the other hats. It is held by the DAO itself and can manage all the other hats via [DAO proposal](/docs/dao-operations/#making-a-proposal).
-
-#### Auto Admin
-
-The [Autonomous Admin](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1) hat is a helper hat that allows members to claim hats where they are eligible rather than require them being assigned directly. This is a contract that has the limited ability to assign hats to members.
-
-#### RaidGuild Member
-
-The [RaidGuild Member](https://app.hatsprotocol.xyz/trees/100/92?hatId=92.1.1) role is the foundation of all the roles that are part of the Guild. It is a requirement to claim most other roles. It can be claimed by having at least [100 DAO voting shares](/docs/membership/raid-guild-shares).
-
-### Proposing a Role
-
-To propose a new role, head over to the Hats App and view the [RaidGuild Hats Tree](https://app.hatsprotocol.xyz/trees/100/92).
+Once the RIP is ready for a vote, prepare the onchain change from the [RaidGuild Hats Tree](https://app.hatsprotocol.xyz/trees/100/1822):
 
 1. Switch to Edit Mode in the top left corner
-2. Find the role that will be the parent of the new role
-3. From the parent role, click the `+` button to create a new child role
-4. Complete the new role details and Return to the roles list
-5. You're now ready to deploy the changes for this new role
-   - Since you likely aren't a wearer of the parent role, you'll need to make a [proposal to deploy the changes](/docs/dao-operations/#making-a-proposal)
-   - If you are a wearer of the parent role, you hit the deploy button to deploy the changes directly
-6. Get the necessary data for the proposal
+2. Find the [top hat](https://app.hatsprotocol.xyz/trees/100/1822?hatId=1822) and click the `+` button to create a new hat beneath it
+3. Complete the new role details and return to the roles list
+4. Get the necessary data for the proposal
    - Open the Transaction Call data section of the roles list
-   - Copy the Hats contract address and use as the target of the transaction for this proposal
-   - Copy the Hats transaction calldata and use as the calldata of the transaction for this proposal
-7. Submit the proposal
+   - Copy the Hats contract address and use it as the target of the transaction
+   - Copy the Hats transaction calldata and use it as the calldata of the transaction
+5. [Submit the DAO proposal](/docs/dao-operations/#making-a-proposal). The DAO wears the top hat, so new hats cannot be deployed directly

@@ -71,7 +71,7 @@ Abuse can result in removal of Cookie Jar access. Serious misuse may also lead t
 
 ## Your Guild Kit
 
-These benefits are available through the Guild’s current infrastructure. Provisioning is coordinated by the **Infrastructure Maestro**; increasing automation makes them easier to activate without changing their availability.
+These benefits are available through the Guild’s current infrastructure. Provisioning is coordinated by the **Infrastructure Steward**; increasing automation makes them easier to activate without changing their availability.
 
 ### Guild Email
 
@@ -81,7 +81,7 @@ Request your own **@raidguild.org email address** for your Guild identity and wo
 
 Get a web presence for your personal site, local initiative, or Tip of the Spear. The Guild can help deploy a site through shared infrastructure, including Railway, and connect a **raidguild.org subdomain** or a custom domain you control.
 
-Bring a short description of the site or initiative, the desired address, and any existing repository to the Infrastructure Maestro. They can coordinate deployment, domain configuration, and ongoing infrastructure needs. A custom domain you control is distinct from a Guild-provided subdomain.
+Bring a short description of the site or initiative, the desired address, and any existing repository to the Infrastructure Steward. They can coordinate deployment, domain configuration, and ongoing infrastructure needs. A custom domain you control is distinct from a Guild-provided subdomain.
 
 Ready to share or host something? See [Share What You Build](/docs/resources/share-what-you-build).
 
@@ -95,12 +95,12 @@ Use [Prism / Queen Raida](/docs/agents/prism) to stay connected to the Guild in 
 - identify projects and opportunities you may want to join; and
 - receive updates through your preferred supported channel, such as email or a Discord message.
 
-Tell the Infrastructure Maestro what you want to follow, the kind of assistance you need, and how you prefer to receive it. The current infrastructure supports personalized setups; further automation is making that setup and delivery more convenient. Assistance uses the sources and permissions available to your profile, rather than unrestricted access to every Guild space.
+Tell the Infrastructure Steward what you want to follow, the kind of assistance you need, and how you prefer to receive it. The current infrastructure supports personalized setups; further automation is making that setup and delivery more convenient. Assistance uses the sources and permissions available to your profile, rather than unrestricted access to every Guild space.
 
 ## Start Using Your Membership
 
 - **Find people and work:** keep your Portal profile current, share your interests, and participate in Guild conversations and gatherings.
-- **Activate your Guild Kit:** contact the Infrastructure Maestro for email, website infrastructure, and personalized AI assistance.
+- **Activate your Guild Kit:** contact the Infrastructure Steward for email, website infrastructure, and personalized AI assistance.
 - **Bring a client engagement or initiative:** coordinate the legal and operating path with the responsible Cleric or operations steward.
 - **Develop an improvement:** follow the RIP process and discuss your proposal with members.
 - **Request smaller-scale support:** use the Cookie Jar’s current access and evidence requirements.

@@ -18,9 +18,9 @@ RaidGuild’s Discord is organized by purpose. Channel names change over time, s
 | **Agency** | Hunts and business development, Cleric resources, client submissions, availability, and Raid operations. Raider Roundtable and Raider Roundup voice spaces live here. |
 | **Raids** | Internal coordination for active client engagements. |
 | **Camps** | Shared engagement spaces where the client is in the room. |
-| **Knowledge** | Keeper of Knowledge stewardship and knowledge operations. |
+| **Knowledge** | Knowledge Steward work and knowledge operations. |
 | **Brand** | Brand Steward work and brand-system coordination. |
-| **Infrastructure** | Infrastructure Maestro work, systems, and Guild tooling. |
+| **Infrastructure** | Infrastructure Steward work, systems, and Guild tooling. |
 | **Valhalla** | Archive and staging for stale Raids, Camps, and other channels before deletion. |
 
 ## Raids and Camps

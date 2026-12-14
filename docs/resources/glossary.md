@@ -24,9 +24,9 @@ The Guild currently also uses **Apprentice** for this stage before full membersh
 
 :::
 
-### Keeper of Knowledge
+### Knowledge Steward
 
-The steward responsibility for durable Guild knowledge across the handbook and other surfaces. It replaces the narrower “Handbook Steward” name.
+The steward responsibility for durable Guild knowledge across the handbook and other surfaces. Previously called “Handbook Steward” and “Keeper of Knowledge.”
 
 ### Placement
 
